@@ -31,11 +31,11 @@ An educational Android app that helps children memorize the Holy Quran through r
 3. Wait for Gradle to sync.
 4. Run the app on an emulator or a real device (internet is required).
 
-##SCREENSHOTS
+## Screenshots
+| Home |  Night Mode | Repeat | About|
+|---|---|---|---|
+| ![](C:\Users\ليان\OneDrive\Desktop\Home.png) | ![](C:\Users\ليان\OneDrive\Desktop\NightMood.png) | ![](C:\Users\ليان\OneDrive\Desktop\repeat.png) | ![](C:\Users\ليان\OneDrive\Desktop\about.png)
 
-| Home |  Night Mode | Repeat |
-|---|---|---|
-| ![](Desktop/home.png) | ![](Desktop/nightMode.png) | ![](Desktop/repeat.png) |
 
 ## 📌 Notes
 
