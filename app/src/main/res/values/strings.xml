@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">QuranKids</string>
+    <string name="prev">◀️ السابق</string>
+    <string name="next">التالي ▶️</string>
+    <string name="surah_progress_format">%1$s — الآية %2$d (تكرار %3$d من %4$d)</string>
+    <string name="default_surah_name">سورة</string>
+</resources>

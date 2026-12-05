@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_repeat">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/bg_toolbar"
+        android:elevation="4dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/mainLayout"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/surahNameText"
+                android:text="اسم السورة"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_title"
+                android:layout_marginBottom="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/ayahText"
+                android:text=""
+                android:textSize="20sp"
+                android:gravity="center"
+                android:textColor="@color/ayah_text"
+                android:background="@color/ayah_bg"
+                android:padding="16dp"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"/>
+
+            <EditText
+                android:id="@+id/fromAyahInput"
+                android:hint="من الآية"
+                android:inputType="number"
+                android:gravity="right|center_vertical"
+                android:textDirection="rtl"
+                android:background="@color/input_bg"
+                android:padding="16dp"
+                android:layout_marginTop="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/toAyahInput"
+                android:hint="إلى الآية"
+                android:inputType="number"
+                android:gravity="right|center_vertical"
+                android:textDirection="rtl"
+                android:background="@color/input_bg"
+                android:padding="16dp"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/repeatCountInput"
+                android:hint="عدد التكرارات"
+                android:inputType="number"
+                android:gravity="right|center_vertical"
+                android:textDirection="rtl"
+                android:background="@color/input_bg"
+                android:padding="16dp"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/playBtn"
+                android:text="▶️ تشغيل"
+                android:textSize="24sp"
+                android:backgroundTint="#BEECC4"
+                app:strokeColor="#7FC98A"
+                app:strokeWidth="2dp"
+                android:textColor="#2E4A2E"
+                android:padding="20dp"
+                android:layout_marginTop="25dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/stopBtn"
+                android:text="⏹ إيقاف"
+                android:textSize="24sp"
+                android:backgroundTint="#F4C2C2"
+                app:strokeColor="#DE8C8C"
+                app:strokeWidth="2dp"
+                android:textColor="#4A2E2E"
+                android:padding="20dp"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="40dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <Button
+                    android:id="@+id/prevBtn"
+                    android:text="▶️ السابق"
+                    android:textSize="20sp"
+                    android:backgroundTint="#FFF4B8"
+                    app:strokeColor="#E0C95F"
+                    app:strokeWidth="2dp"
+                    android:textColor="#4A3F55"
+                    android:padding="16dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <Button
+                    android:id="@+id/nextBtn"
+                    android:text="التالي ◀️"
+                    android:textSize="20sp"
+                    android:backgroundTint="#FFF4B8"
+                    app:strokeColor="#E0C95F"
+                    app:strokeWidth="2dp"
+                    android:textColor="#4A3F55"
+                    android:padding="16dp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/viewImageBtn"
+                android:text="عرض السورة"
+                android:textSize="20sp"
+                android:backgroundTint="#D7ECFF"
+                app:strokeColor="#9CC6EA"
+                app:strokeWidth="2dp"
+                android:textColor="#3A4A5A"
+                android:padding="16dp"
+                android:layout_marginTop="25dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
